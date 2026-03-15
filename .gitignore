@@ -1,0 +1,4 @@
+.https_           # virtual environment
+*.pem             # ignore all certificates and keys
+__pycache__/      # python cache
+*.pyc
